@@ -1,6 +1,6 @@
 This page contains all the useful information to make your mods compatible with Ammo Logistics.
 
-#### Configuring magazine data
+### Configuring magazine data
 Magazine data is stored inside of the `CVO_Magazines` class for the whole families of magazines.
 This is what configuring magazine data looks like:
 
